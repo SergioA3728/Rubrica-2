@@ -1,0 +1,25 @@
+# PHP
+*.log
+*.cache
+.env
+.env.local
+
+# Azure
+.deployment
+deploy.sh
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.bak
+*.zip
